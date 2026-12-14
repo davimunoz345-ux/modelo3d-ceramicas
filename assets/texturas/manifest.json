@@ -1,0 +1,312 @@
+{
+  "license": "CC0 1.0",
+  "textureLimitBytes": 25000000,
+  "textures": [
+    {
+      "key": "madera-roble-claro",
+      "name": "roble-claro",
+      "label": "Roble claro",
+      "family": "madera",
+      "tintHex": "#C8A373",
+      "provider": "ambientCG",
+      "sourceId": "WoodFloor051",
+      "sourceTitle": "Wood Floor 051",
+      "sourceUrl": "https://ambientcg.com/a/WoodFloor051",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "madera/roble-claro_color.jpg",
+        "normal": "madera/roble-claro_normal.jpg",
+        "roughness": "madera/roble-claro_roughness.jpg"
+      }
+    },
+    {
+      "key": "madera-nogal",
+      "name": "nogal",
+      "label": "Nogal",
+      "family": "madera",
+      "tintHex": "#765136",
+      "provider": "ambientCG",
+      "sourceId": "WoodFloor064",
+      "sourceTitle": "Wood Floor 064",
+      "sourceUrl": "https://ambientcg.com/a/WoodFloor064",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "madera/nogal_color.jpg",
+        "normal": "madera/nogal_normal.jpg",
+        "roughness": "madera/nogal_roughness.jpg"
+      }
+    },
+    {
+      "key": "madera-tablas-anchas",
+      "name": "tablas-anchas",
+      "label": "Tablas anchas",
+      "family": "madera",
+      "tintHex": "#AA8055",
+      "provider": "ambientCG",
+      "sourceId": "Planks037A",
+      "sourceTitle": "Planks 037 A",
+      "sourceUrl": "https://ambientcg.com/a/Planks037A",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "madera/tablas-anchas_color.jpg",
+        "normal": "madera/tablas-anchas_normal.jpg",
+        "roughness": "madera/tablas-anchas_roughness.jpg"
+      }
+    },
+    {
+      "key": "marmol-blanco-veteado",
+      "name": "blanco-veteado",
+      "label": "Mármol blanco veteado",
+      "family": "marmol",
+      "tintHex": "#DDDCD6",
+      "provider": "ambientCG",
+      "sourceId": "Marble021",
+      "sourceTitle": "Marble 021",
+      "sourceUrl": "https://ambientcg.com/a/Marble021",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "marmol/blanco-veteado_color.jpg",
+        "normal": "marmol/blanco-veteado_normal.jpg",
+        "roughness": "marmol/blanco-veteado_roughness.jpg"
+      }
+    },
+    {
+      "key": "marmol-beige",
+      "name": "beige",
+      "label": "Mármol beige",
+      "family": "marmol",
+      "tintHex": "#C8B58C",
+      "provider": "ambientCG",
+      "sourceId": "Marble014",
+      "sourceTitle": "Marble 014",
+      "sourceUrl": "https://ambientcg.com/a/Marble014",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "marmol/beige_color.jpg",
+        "normal": "marmol/beige_normal.jpg",
+        "roughness": "marmol/beige_roughness.jpg"
+      }
+    },
+    {
+      "key": "marmol-gris",
+      "name": "gris",
+      "label": "Mármol gris",
+      "family": "marmol",
+      "tintHex": "#9B9B9B",
+      "provider": "ambientCG",
+      "sourceId": "Marble012",
+      "sourceTitle": "Marble 012",
+      "sourceUrl": "https://ambientcg.com/a/Marble012",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "marmol/gris_color.jpg",
+        "normal": "marmol/gris_normal.jpg",
+        "roughness": "marmol/gris_roughness.jpg"
+      }
+    },
+    {
+      "key": "cemento-gris-claro",
+      "name": "gris-claro",
+      "label": "Cemento gris claro",
+      "family": "cemento",
+      "tintHex": "#B9B9B9",
+      "provider": "ambientCG",
+      "sourceId": "Concrete034",
+      "sourceTitle": "Concrete 034",
+      "sourceUrl": "https://ambientcg.com/a/Concrete034",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "cemento/gris-claro_color.jpg",
+        "normal": "cemento/gris-claro_normal.jpg",
+        "roughness": "cemento/gris-claro_roughness.jpg"
+      }
+    },
+    {
+      "key": "cemento-gris-oscuro",
+      "name": "gris-oscuro",
+      "label": "Cemento gris oscuro",
+      "family": "cemento",
+      "tintHex": "#646464",
+      "provider": "ambientCG",
+      "sourceId": "Concrete017",
+      "sourceTitle": "Concrete 017",
+      "sourceUrl": "https://ambientcg.com/a/Concrete017",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "cemento/gris-oscuro_color.jpg",
+        "normal": "cemento/gris-oscuro_normal.jpg",
+        "roughness": "cemento/gris-oscuro_roughness.jpg"
+      }
+    },
+    {
+      "key": "cemento-gris-medio",
+      "name": "gris-medio",
+      "label": "Cemento pulido gris medio",
+      "family": "cemento",
+      "tintHex": "#91918E",
+      "provider": "ambientCG",
+      "sourceId": "Concrete048",
+      "sourceTitle": "Concrete 048",
+      "sourceUrl": "https://ambientcg.com/a/Concrete048",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "cemento/gris-medio_color.jpg",
+        "normal": "cemento/gris-medio_normal.jpg",
+        "roughness": "cemento/gris-medio_roughness.jpg"
+      }
+    },
+    {
+      "key": "piedra-pizarra-pulida",
+      "name": "pizarra-pulida",
+      "label": "Pizarra pulida",
+      "family": "piedra",
+      "tintHex": "#717779",
+      "provider": "Poly Haven",
+      "sourceId": "slate_floor",
+      "sourceTitle": "Slate Floor",
+      "sourceUrl": "https://polyhaven.com/a/slate_floor",
+      "credit": "Dimitrios Savva",
+      "files": {
+        "color": "piedra/pizarra-pulida_color.jpg",
+        "normal": "piedra/pizarra-pulida_normal.jpg",
+        "roughness": "piedra/pizarra-pulida_roughness.jpg"
+      }
+    },
+    {
+      "key": "piedra-pizarra-rustica",
+      "name": "pizarra-rustica",
+      "label": "Pizarra rústica",
+      "family": "piedra",
+      "tintHex": "#68645F",
+      "provider": "Poly Haven",
+      "sourceId": "slate_floor_03",
+      "sourceTitle": "Slate Floor 03",
+      "sourceUrl": "https://polyhaven.com/a/slate_floor_03",
+      "credit": "Dimitrios Savva",
+      "files": {
+        "color": "piedra/pizarra-rustica_color.jpg",
+        "normal": "piedra/pizarra-rustica_normal.jpg",
+        "roughness": "piedra/pizarra-rustica_roughness.jpg"
+      }
+    },
+    {
+      "key": "piedra-piedra-natural",
+      "name": "piedra-natural",
+      "label": "Piedra natural",
+      "family": "piedra",
+      "tintHex": "#B3A68E",
+      "provider": "Poly Haven",
+      "sourceId": "stone_tiles_02",
+      "sourceTitle": "Stone Tiles 02",
+      "sourceUrl": "https://polyhaven.com/a/stone_tiles_02",
+      "credit": "Charlotte Baglioni",
+      "files": {
+        "color": "piedra/piedra-natural_color.jpg",
+        "normal": "piedra/piedra-natural_normal.jpg",
+        "roughness": "piedra/piedra-natural_roughness.jpg"
+      }
+    },
+    {
+      "key": "azulejo-subway-blanco",
+      "name": "subway-blanco",
+      "label": "Azulejo subway blanco",
+      "family": "ceramica",
+      "tintHex": "#E4E0D7",
+      "provider": "ambientCG",
+      "sourceId": "Tiles010",
+      "sourceTitle": "Tiles 010",
+      "sourceUrl": "https://ambientcg.com/a/Tiles010",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "azulejo/subway-blanco_color.jpg",
+        "normal": "azulejo/subway-blanco_normal.jpg",
+        "roughness": "azulejo/subway-blanco_roughness.jpg"
+      }
+    },
+    {
+      "key": "azulejo-subway-verde",
+      "name": "subway-verde",
+      "label": "Azulejo subway verde",
+      "family": "ceramica",
+      "tintHex": "#74877A",
+      "provider": "ambientCG",
+      "sourceId": "Tiles032",
+      "sourceTitle": "Tiles 032",
+      "sourceUrl": "https://ambientcg.com/a/Tiles032",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "azulejo/subway-verde_color.jpg",
+        "normal": "azulejo/subway-verde_normal.jpg",
+        "roughness": "azulejo/subway-verde_roughness.jpg"
+      }
+    },
+    {
+      "key": "azulejo-subway-azul",
+      "name": "subway-azul",
+      "label": "Azulejo subway azul",
+      "family": "ceramica",
+      "tintHex": "#6C8491",
+      "provider": "ambientCG",
+      "sourceId": "Tiles029",
+      "sourceTitle": "Tiles 029",
+      "sourceUrl": "https://ambientcg.com/a/Tiles029",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "azulejo/subway-azul_color.jpg",
+        "normal": "azulejo/subway-azul_normal.jpg",
+        "roughness": "azulejo/subway-azul_roughness.jpg"
+      }
+    },
+    {
+      "key": "enlucido-estuco-blanco",
+      "name": "estuco-blanco",
+      "label": "Enlucido blanco mate",
+      "family": "pintura",
+      "tintHex": "#E1DDD2",
+      "provider": "ambientCG",
+      "sourceId": "Plaster001",
+      "sourceTitle": "Plaster 001",
+      "sourceUrl": "https://ambientcg.com/a/Plaster001",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "enlucido/estuco-blanco_color.jpg",
+        "normal": "enlucido/estuco-blanco_normal.jpg",
+        "roughness": "enlucido/estuco-blanco_roughness.jpg"
+      }
+    },
+    {
+      "key": "enlucido-enlucido-suave",
+      "name": "enlucido-suave",
+      "label": "Enlucido liso",
+      "family": "pintura",
+      "tintHex": "#DDD3C1",
+      "provider": "ambientCG",
+      "sourceId": "Plaster002",
+      "sourceTitle": "Plaster 002",
+      "sourceUrl": "https://ambientcg.com/a/Plaster002",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "enlucido/enlucido-suave_color.jpg",
+        "normal": "enlucido/enlucido-suave_normal.jpg",
+        "roughness": "enlucido/enlucido-suave_roughness.jpg"
+      }
+    },
+    {
+      "key": "enlucido-pintura-mate",
+      "name": "pintura-mate",
+      "label": "Muro pintado mate",
+      "family": "pintura",
+      "tintHex": "#B7B6B2",
+      "provider": "ambientCG",
+      "sourceId": "PaintedPlaster017",
+      "sourceTitle": "Painted Plaster 017",
+      "sourceUrl": "https://ambientcg.com/a/PaintedPlaster017",
+      "credit": "ambientCG (el API de recursos no expone autor individual)",
+      "files": {
+        "color": "enlucido/pintura-mate_color.jpg",
+        "normal": "enlucido/pintura-mate_normal.jpg",
+        "roughness": "enlucido/pintura-mate_roughness.jpg"
+      }
+    }
+  ]
+}

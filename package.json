@@ -1,0 +1,35 @@
+{
+  "name": "modelo3d-ceramicas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "catalogo": "node scripts/generar-catalogo.mjs",
+    "productos": "python scripts/importar_productos.py",
+    "texturas:pbr": "node scripts/descargar_texturas.js",
+    "optimizar": "node scripts/optimizar-imagenes.mjs && node scripts/generar-catalogo.mjs",
+    "dev": "node scripts/generar-catalogo.mjs && vite",
+    "build": "node scripts/generar-catalogo.mjs && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.114.0",
+    "@react-three/fiber": "^8.17.10",
+    "idb-keyval": "^6.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "three": "~0.160.1",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "vite": "^5.4.8"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
